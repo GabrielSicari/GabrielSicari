@@ -1,7 +1,8 @@
 # Gabriel Sicari Moretti
 
-Desenvolvedor de BI. Construo modelos semânticos rápidos e painéis que levam a uma decisão.
-BI developer. I build fast semantic models and dashboards that lead to a decision.
+Profissional de dados. Trabalho com BI, análise, engenharia de dados e machine learning, do dado bruto até a decisão.
+
+Data professional. I work across BI, analytics, data engineering and machine learning, from raw data to the decision.
 
 **[Portfólio em português](https://gabrielsicari.github.io/#pt) · [Portfolio in English](https://gabrielsicari.github.io/#en) · [LinkedIn](https://www.linkedin.com/in/gabrielsicari/)**
 
